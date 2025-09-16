@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/vasja/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/geometry-dash-ai/mlruns/312093094178063732/dd4a92c4ba244988aa1851abd70dc571/artifacts
+end_time: 1757942313042
+entry_point_name: ''
+experiment_id: '312093094178063732'
+lifecycle_stage: active
+run_id: dd4a92c4ba244988aa1851abd70dc571
+run_name: casual-ray-984
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757942312981
+status: 4
+tags: []
+user_id: vasja

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/vasja/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/geometry-dash-ai/mlruns/976337988953431304/models/m-3312587400a2441684b8461741e7a56e/artifacts
+creation_timestamp: 1757948739933
+experiment_id: '976337988953431304'
+last_updated_timestamp: 1757948743629
+model_id: m-3312587400a2441684b8461741e7a56e
+model_type: null
+name: model_episode_50
+source_run_id: 51bf4d9f5ba14942a8cc06dc39ff7d64
+status: 2
+status_message: null

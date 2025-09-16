@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/vasja/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/geometry-dash-ai/mlruns/976337988953431304/models/m-8351782e911147039ce1b09e89c3fb38/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.13.2
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.8.0+cpu
+mlflow_version: 3.3.2
+model_id: m-8351782e911147039ce1b09e89c3fb38
+model_size_bytes: 6747329
+model_uuid: m-8351782e911147039ce1b09e89c3fb38
+prompts: null
+run_id: ec28d22e3f1f473a9a7bffc50f1929f5
+utc_time_created: '2025-09-15 13:39:33.998141'

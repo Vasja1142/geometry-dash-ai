@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/vasja/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/geometry-dash-ai/mlruns/489245732660266413/models/m-fba385c1744e45c994ee88a67eff353b/artifacts
+creation_timestamp: 1757964122333
+experiment_id: '489245732660266413'
+last_updated_timestamp: 1757964126357
+model_id: m-fba385c1744e45c994ee88a67eff353b
+model_type: null
+name: final_model_interrupted
+source_run_id: 4c9f55a5b546410c8120a95dc6693820
+status: 2
+status_message: null
